@@ -24,7 +24,6 @@ Start Jupyter notebook to write a Python script that will read the parquet file 
 ```
 
 ```
-#!python
 from pyspark.ml import Pipeline
 from pyspark.ml.feature import Tokenizer, RegexTokenizer
 from pyspark.ml.classification import LogisticRegression
@@ -97,7 +96,6 @@ spark-shell
 ```
 
 ```
-#!scala
 
 import org.apache.spark._
 import org.apache.spark.rdd._
